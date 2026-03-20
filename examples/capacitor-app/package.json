@@ -21,7 +21,7 @@
     "@capacitor/android": "^4.6.3",
     "@capacitor/cli": "latest",
     "@capacitor/ios": "^4.6.3",
-    "vite": "^2.9.13"
+    "vite": "^8.0.1"
   },
   "author": "",
   "license": "ISC"
