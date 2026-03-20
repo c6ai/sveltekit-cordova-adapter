@@ -13,13 +13,13 @@
 		"@neoconfetti/svelte": "^1.0.0",
 		"@ptkdev/sveltekit-cordova-adapter": "latest",
 		"@sveltejs/adapter-auto": "^2.0.0",
-		"@sveltejs/kit": "^1.5.0",
+		"@sveltejs/kit": "^2.55.0",
 		"@types/cookie": "^0.5.1",
-		"svelte": "^3.54.0",
+		"svelte": "^5.54.0",
 		"svelte-check": "^3.0.1",
 		"tslib": "^2.4.1",
 		"typescript": "^4.9.3",
-		"vite": "^4.0.0"
+		"vite": "^8.0.1"
 	},
 	"type": "module"
 }

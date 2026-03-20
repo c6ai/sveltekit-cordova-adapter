@@ -81,14 +81,14 @@
 		"prettier": "^2.8.4",
 		"shelljs": "^0.8.5",
 		"sirv": "^2.0.2",
-		"svelte": "^3.55.1",
+		"svelte": "^5.54.0",
 		"ts-jest": "^29.0.5",
 		"ts-node": "^10.9.1",
 		"ts-patch": "^2.1.0",
 		"typescript": "^4.9.5",
 		"typescript-transform-paths": "^3.4.6",
 		"uvu": "^0.5.6",
-		"vite": "^4.1.1",
+		"vite": "^8.0.1",
 		"yargs": "^17.6.2"
 	},
 	"peerDependencies": {
